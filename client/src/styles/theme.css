@@ -67,6 +67,9 @@ main.container.page { flex: 1; }
 .hero-content h1 { color: white; }
 .hero-content .btn { align-self: flex-start; }
 .site-footer:focus-visible, .home-hero:focus-visible { outline-color: white; }
+.item-card { padding: 0; overflow: hidden; }
+.item-card .card-cover { width: 100%; height: 220px; object-fit: cover; }
+.item-card .card-body { padding: 16px; }
 .card-image {
   display: block;
   width: 100%;
