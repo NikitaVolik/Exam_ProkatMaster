@@ -124,7 +124,7 @@ export default function AdminPage() {
         <button
           type="button"
           className="sort-direction"
-          onClick={event => {
+          onClick={() => {
             setSort(value => value === "asc" ? "desc" : "asc")
             setPage(1)
           }}
